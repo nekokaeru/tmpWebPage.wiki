@@ -7,3 +7,9 @@
 
 研究室代表:[森 直樹](https://www.omu.ac.jp/i/ci/profs/)
 
+[研究事例](https://www.omu.ac.jp/i/dci/research/)
+
+
+
+
+![bnr_01](https://github.com/nekokaeru/tmpWebPage/assets/20608056/750dc07d-8c3c-47f0-9c94-b30695f9a43f)
