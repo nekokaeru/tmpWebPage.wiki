@@ -12,4 +12,4 @@
 
 
 
-![bnr_01](https://github.com/nekokaeru/tmpWebPage/assets/20608056/750dc07d-8c3c-47f0-9c94-b30695f9a43f)
+![bnr_01](https://github.com/nekokaeru/tmpWebPage/assets/20608056/750dc07d-8c3c-47f0-9c94-b30695f9a43f)(https://jka-cycle.jp)
