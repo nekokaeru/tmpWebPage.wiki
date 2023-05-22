@@ -10,5 +10,5 @@
 [研究事例](https://www.omu.ac.jp/i/dci/research/)
 
 [![bnr_05](https://github.com/nekokaeru/tmpWebPage/assets/20608056/e2ab7421-797c-487d-879d-30b47af9af14)](https://jka-cycle.jp/)
-[![bnr_01](https://github.com/nekokaeru/tmpWebPage/assets/20608056/46e6acb1-0e50-4ceb-ba8d-02def3cf7145)](https://keirin.jp/pc/top)
+[![bnr_01](https://github.com/nekokaeru/tmpWebPage/assets/20608056/46e6acb1-0e50-4ceb-ba8d-02def3cf7145)](http://keirin.jp/pc/top)
 
